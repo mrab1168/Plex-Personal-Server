@@ -233,6 +233,8 @@ Each Unraid data disk is a normal filesystem (usually XFS, sometimes btrfs or ZF
 
 If a household has a Samsung TV, a ~$30 streaming stick makes Jellyfin painless.
 
+**Family TV: Sony.** Sony TVs from about 2015 on run Android TV or Google TV, so the official Jellyfin app installs from the Google Play Store on the TV. Plex works there too, which makes Sony a good TV for trying both side by side.
+
 ### Your upload speed is the limit
 
 - Budget about 8–10 Mbps of **upload** per 1080p stream. If both homes watch at once, you need about 25 Mbps of upload with headroom.
@@ -445,6 +447,6 @@ HOMELAB-PLAN.md          # this file
 
 1. **Spare PC specs:** run `host/inventory.sh` and share the report.
 2. **Upload speed** at your house. This decides how many family streams can run at once, and at what quality.
-3. **Family devices:** what do your parents and sister watch on (Roku, Fire TV, Apple TV, smart TV brand)?
-4. **Backblaze:** is it B2 or the Personal Backup plan, and does it hold a full copy of the media?
+3. ~~Family devices~~: Sony TV (Android/Google TV), so Jellyfin and Plex both work (§6).
+4. ~~Backblaze~~: B2. Still to check: how much of the media it holds (bucket size in the B2 web console).
 5. **Family backup box:** would your parents or sister be OK hosting a small, quiet box on their network?
