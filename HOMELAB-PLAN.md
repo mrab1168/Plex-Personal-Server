@@ -13,7 +13,7 @@ because it's the requirement. Everything else is FOSS.
 | Piece | Today |
 |---|---|
 | Host | Windows, services run through NSSM, everything lives under `C:\rclone` and `C:\ProgramData\NzbDrone` |
-| New server | A spare PC currently running Unraid. Specs pending: run `host/inventory.sh` (§2) |
+| New server | Spare PC on Unraid 6.12: Gigabyte B85M-DS3H, i5-4690 (4th gen), 16 GB DDR3 (2 slots free, max 32 GB), GTX 750 Ti, 1 GbE, one 14 TB Seagate Exos assigned as parity (no data disks, so it holds nothing to keep). No SSD. BIOS clock is wrong |
 | Library | About 14 TB of media, played from an rclone crypt mount of Google Drive (`M:`); local X/B drives for seeding |
 | Pipeline | Ombi → Sonarr/Radarr → Jackett → Deluge (labels route files to X or B) → copy to `M:` → Plex scans |
 | Cloud | Google Drive and Backblaze. Both work, both cost more than you'd like |
@@ -445,7 +445,7 @@ HOMELAB-PLAN.md          # this file
 
 ## 12. Open decisions
 
-1. **Spare PC specs:** run `host/inventory.sh` and share the report.
+1. ~~Spare PC specs~~: done. Needs: a boot SSD, an Intel Arc A310 for HEVC/AV1 transcoding (neither the i5-4690 nor the GTX 750 Ti can do HEVC), and at least two more 14 TB+ drives.
 2. **Upload speed** at your house. This decides how many family streams can run at once, and at what quality.
 3. ~~Family devices~~: Sony TV (Android/Google TV), so Jellyfin and Plex both work (§6).
 4. ~~Backblaze~~: B2. Still to check: how much of the media it holds (bucket size in the B2 web console).
