@@ -450,3 +450,26 @@ HOMELAB-PLAN.md          # this file
 3. ~~Family devices~~: Sony TV (Android/Google TV), so Jellyfin and Plex both work (§6).
 4. ~~Backblaze~~: B2. Still to check: how much of the media it holds (bucket size in the B2 web console).
 5. **Family backup box:** would your parents or sister be OK hosting a small, quiet box on their network?
+
+---
+
+## 13. Decisions so far (December 2026)
+
+These override earlier sections where they conflict.
+
+| Topic | Decision |
+|---|---|
+| Layout | **Two boxes.** Old i5-4690 PC = Unraid server, always on, stays on site. i7-6700K PC = Windows desktop, gaming and AI |
+| Server OS | **Unraid** (buy a license; currently on the trial). FOSS is a preference, not a rule |
+| Server power budget | ~75 W average, 24/7. Remove the GTX 750 Ti from the server; let array disks spin down |
+| Old 3/2/1/1 TB drives | Nothing to keep. Use as local backup targets via the Unassigned Devices plugin, not in the array (they're old and would use up SATA ports) |
+| Array | 14 TB parity + 14 TB+ CMR data drives, target ~20 TB usable |
+| Server cache | New 1 TB SATA SSD |
+| Next purchase | **GPU for the 6700K PC** (12–16 GB RTX; used RTX 3060 12 GB as the budget pick). PSU is 750 W |
+| Gaming | 1440p medium now, 4K later. Sunshine on the gaming PC, Moonlight on the Sony TV, laptop and phone |
+| AI | Ollama on the gaming PC's GPU, on demand and overnight. Server runs Open WebUI (local + OpenAI + Anthropic), Immich (ML offloaded to the gaming PC), Paperless-ngx, n8n, JupyterLab |
+| Media | Plex **and** Jellyfin on the same library. Self-hosting matters a lot; Plex Pass ($70/yr) feels high, so start family on Jellyfin and keep Plex as the fallback |
+| Family | 1080p remote streams, Sony (Google TV) apps |
+| Backups | Local backup box/drives on site; cloud ≤ $50/month: B2 for irreplaceable data + Glacier Deep Archive or Hetzner for media |
+| Budget | ~$500 up front, ~$100/month |
+| Pending | Games list (from Steam/RescueTime) to check for anti-cheat that blocks VMs |
