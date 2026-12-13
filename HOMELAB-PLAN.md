@@ -475,3 +475,26 @@ These override earlier sections where they conflict.
 | Pending | Games list (from Steam/RescueTime) to check for anti-cheat that blocks VMs |
 | **B2 contents (found Dec 2026)** | Buckets `CryptData`, `Exos-Backup`, `Final-for-HDDs`. `Final-for-HDDs` (5.27 TB) is the only known copy of the old 3/2/1 TB drives' data (C drive, school, movies, random). **Do not delete it.** That overrides the §8 step "remove the media copy from B2". At $6.95/TB it costs about $37/month on its own; size the other two buckets before choosing cold storage |
 | Games (Steam + RescueTime) | Mostly single-player or VM-tolerant (Cities: Skylines, OOTP, Borderlands, BioShock, D2R, OSRS/RuneLite, MSFS, Civ). Caution: GTA Online (BattlEye) and Rocket League (Easy Anti-Cheat). The layout stays two boxes, so the gaming PC remains bare metal either way |
+
+## 14. Drive assignments (December 2026)
+
+| Drive | Size | Role | Before reusing |
+|---|---|---|---|
+| Seagate Exos ST14000NM000J | 14 TB | **Array disk1** (data). Becomes data, not parity, until a second 14 TB+ drive arrives; that one becomes parity (it must be ≥ the largest data drive) | Holds only Unraid parity. No files to lose |
+| Kingston SSD | 480 GB | **Cache pool**: appdata, Docker, downloads | Check its contents read-only first (Unassigned Devices); copy anything wanted |
+| Toshiba MQ01ABD100 (2.5") | 1 TB | Local backup target (Unassigned Devices) | Covered by B2 `Final-for-HDDs`? Verify, then wipe |
+| Seagate ST3000DM001 | 3 TB | Offline rotating backup, or retire. Failure-prone model, never the only copy | B2 `Final-for-HDDs` (`K_Movies`): verify decrypt + spot-restore first |
+| Seagate ST2000DL003 | 2 TB | Offline backup, or retire | B2 `Final-for-HDDs` (`Q_School`): verify first |
+| Samsung HD103SJ | 1 TB | Retire | B2 `Final-for-HDDs` (`G_Random`): verify first |
+| Samsung/Seagate HN-M500MBB (2.5") | 500 GB | Spare or scratch | Check contents |
+| WD3200KS | 320 GB | Retire | Check contents |
+| IDE: WD2000BB, WD1200JB ×2, Barracuda 7200.7, Maxtor 5T040H4 | 40–200 GB | Retire | Copy anything wanted with a USB IDE/SATA adapter first; may hold 2001–2006 family files not in B2 |
+
+**SATA ports on the server (6):** Exos 14 TB, Kingston cache, new 14 TB+ (parity), new 14 TB+ (data), Toshiba backup target, one spare.
+
+**Never-lose-data rules**
+1. Nothing gets formatted, wiped or put through New Config until its contents are either verified in B2 (decrypted names + a spot restore that opens) or copied somewhere else.
+2. Old drives stay **physically unplugged and labeled** while the array is being changed.
+3. Back up the Unraid flash drive before every array change.
+4. Never delete anything from B2 `Final-for-HDDs`.
+5. Any warning on screen you didn't expect: stop, screenshot, ask.
