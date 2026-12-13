@@ -473,3 +473,5 @@ These override earlier sections where they conflict.
 | Backups | Local backup box/drives on site; cloud ≤ $50/month: B2 for irreplaceable data + Glacier Deep Archive or Hetzner for media |
 | Budget | ~$500 up front, ~$100/month |
 | Pending | Games list (from Steam/RescueTime) to check for anti-cheat that blocks VMs |
+| **B2 contents (found Dec 2026)** | Buckets `CryptData`, `Exos-Backup`, `Final-for-HDDs`. `Final-for-HDDs` (5.27 TB) is the only known copy of the old 3/2/1 TB drives' data (C drive, school, movies, random). **Do not delete it.** That overrides the §8 step "remove the media copy from B2". At $6.95/TB it costs about $37/month on its own; size the other two buckets before choosing cold storage |
+| Games (Steam + RescueTime) | Mostly single-player or VM-tolerant (Cities: Skylines, OOTP, Borderlands, BioShock, D2R, OSRS/RuneLite, MSFS, Civ). Caution: GTA Online (BattlEye) and Rocket League (Easy Anti-Cheat). The layout stays two boxes, so the gaming PC remains bare metal either way |
